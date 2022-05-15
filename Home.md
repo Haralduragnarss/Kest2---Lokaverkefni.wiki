@@ -1,1 +1,1 @@
-Welcome to the Kest2---Lokaverkefni wiki!
+Velkominn, hérna er lokaverkefnið mitt í Kest2
