@@ -1,0 +1,1 @@
+Velkominn, hérna er lokaverkefnið mitt í KEST2!
